@@ -1,0 +1,171 @@
+{
+ "semana": "2026-S49",
+ "atualizadoEm": "2026-12-01T01:46:14.552Z",
+ "avisos": [
+  "Feed Compre Rural falhou: Compre Rural: HTTP 403"
+ ],
+ "termometro": {
+  "relevantes": 5,
+  "saldo": 0.8,
+  "porVariavel": {
+   "femeas": {
+    "n": 1,
+    "saldo": 1
+   },
+   "oferta": {
+    "n": 1,
+    "saldo": 1
+   },
+   "exportacao": {
+    "n": 3,
+    "saldo": 0.67
+   }
+  }
+ },
+ "itens": [
+  {
+   "fonte": "BeefPoint",
+   "titulo": "Produção mundial de carne bovina deve cair em 2026, enquanto comércio internacional cresce, prevê FAO",
+   "link": "https://beefpoint.com.br/producao-mundial-de-carne-bovina-deve-cair-em-2026-enquanto-comercio-internacional-cresce-preve-fao/",
+   "data": "2026-11-30",
+   "resumo": "A produção mundial de carne bovina deverá recuar em 2026, mesmo com a expectativa de crescimento da oferta global de carnes. Segundo a Organização das Nações […]",
+   "classe": {
+    "relevante": true,
+    "direcao": "sobe",
+    "variavel": "oferta"
+   }
+  },
+  {
+   "fonte": "BeefPoint",
+   "titulo": "Goiás fatura US$ 1,7 bilhão com exportações de carne bovina",
+   "link": "https://beefpoint.com.br/goias-fatura-us-17-bilhao-com-exportacoes-de-carne-bovina/",
+   "data": "2026-11-30",
+   "resumo": "As exportações de carne bovina de Goiás somaram US$ 1,7 bilhão entre janeiro e setembro de 2026, crescimento de 15,5% em relação ao mesmo período de […]",
+   "classe": {
+    "relevante": true,
+    "direcao": "sobe",
+    "variavel": "exportacao"
+   }
+  },
+  {
+   "fonte": "BeefPoint",
+   "titulo": "Indicador do Boi DATAGRO – Boletim de 27-novembro-2026",
+   "link": "https://beefpoint.com.br/indicador-do-boi-datagro-boletim-de-27-novembro-2026/",
+   "data": "2026-11-30",
+   "resumo": "Fonte: Indicador do Boi DATAGRO.",
+   "classe": {
+    "relevante": true,
+    "direcao": "neutro",
+    "variavel": "mercado"
+   }
+  },
+  {
+   "fonte": "Folha Agrícola",
+   "titulo": "Cuidados com a vaca e o bezerro no pré e pós-parto: como evitar problemas?",
+   "link": "https://folhaagricola.com.br/2026/11/30/cuidados-com-a-vaca-e-o-bezerro-no-pre-e-pos-parto-como-evitar-problemas/",
+   "data": "2026-11-30",
+   "resumo": "Os cuidados com a vaca e o bezerro antes do parto são extremamente importantes, uma vez que qualquer problema na hora do nascimento pode comprometer o desempenho produtivo de ambos. É importante estar atento desde a escolha do touro, passan",
+   "classe": {
+    "relevante": false,
+    "direcao": "neutro",
+    "variavel": "outro"
+   }
+  },
+  {
+   "fonte": "Folha Agrícola",
+   "titulo": "Nelore contesta acusações de Macron e defende competitividade da pecuária nacional",
+   "link": "https://folhaagricola.com.br/2026/11/30/nelore-contesta-acusacoes-de-macron-e-defende-competitividade-da-pecuaria-nacional/",
+   "data": "2026-11-30",
+   "resumo": "A Associação dos Criadores de Nelore do Brasil (ACNB) repudia as declarações do presidente da França, Emmanuel Macron, que, durante reunião com representantes do setor agrícola do seu país, em 25 de novembro, classificou a carne brasileira ",
+   "classe": {
+    "relevante": false,
+    "direcao": "neutro",
+    "variavel": "politica"
+   }
+  },
+  {
+   "fonte": "Canal do Criador",
+   "titulo": "Pecuaristas de MT têm até 10 de dezembro para declarar rebanho",
+   "link": "https://canaldocriador.com.br/lance-rural/pecuaristas-mt-prazo-declarar-rebanho/",
+   "data": "2026-11-29",
+   "resumo": "Atualização é obrigatória para todos os produtores rurais de Mato Grosso; descumprimento do prazo pode resultar em multa",
+   "classe": {
+    "relevante": false,
+    "direcao": "neutro",
+    "variavel": "politica"
+   }
+  },
+  {
+   "fonte": "BeefPoint",
+   "titulo": "Austrália lança inteligência artificial que responde a dúvidas de pecuaristas com base em pesquisas científicas",
+   "link": "https://beefpoint.com.br/australia-lanca-inteligencia-artificial-que-responde-a-duvidas-de-pecuaristas-com-base-em-pesquisas-cientificas/",
+   "data": "2026-11-27",
+   "resumo": "A Meat & Livestock Australia (MLA), organização australiana de pesquisa e desenvolvimento do setor de carnes, lançou uma ferramenta de inteligência artificial que permite aos pecuaristas […]",
+   "classe": {
+    "relevante": false,
+    "direcao": "neutro",
+    "variavel": "outro"
+   }
+  },
+  {
+   "fonte": "BeefPoint",
+   "titulo": "De subproduto a ingrediente de alto valor: indústria de carnes amplia investimentos em colágeno",
+   "link": "https://beefpoint.com.br/de-subproduto-a-ingrediente-de-alto-valor-industria-de-carnes-amplia-investimentos-em-colageno/",
+   "data": "2026-11-27",
+   "resumo": "O colágeno, tradicionalmente associado ao aproveitamento de subprodutos da indústria frigorífica, vem ganhando importância estratégica no setor de proteína animal. Com investimentos em tecnologia e novas […]",
+   "classe": {
+    "relevante": false,
+    "direcao": "neutro",
+    "variavel": "outro"
+   }
+  },
+  {
+   "fonte": "BeefPoint",
+   "titulo": "CEPEA: Diferença de preços entre boi gordo e fêmeas sinaliza mudanças no ciclo pecuário",
+   "link": "https://beefpoint.com.br/cepea-diferenca-de-precos-entre-boi-gordo-e-femeas-sinaliza-mudancas-no-ciclo-pecuario/",
+   "data": "2026-11-27",
+   "resumo": "A valorização dos animais de reposição e o interesse dos pecuaristas pela recomposição dos rebanhos começam a influenciar a dinâmica de oferta e a formação dos […]",
+   "classe": {
+    "relevante": true,
+    "direcao": "sobe",
+    "variavel": "femeas"
+   }
+  },
+  {
+   "fonte": "Canal do Criador",
+   "titulo": "ABIEC repudia declarações de Macron sobre a carne bovina brasileira",
+   "link": "https://canaldocriador.com.br/lance-rural/abiec-repudia-macron-carne-bovina-brasileira/",
+   "data": "2026-11-27",
+   "resumo": "A Associação Brasileira das Indústrias Exportadoras de Carnes (ABIEC) divulgou uma nota à imprensa em repúdio às declarações do presidente da França, Emmanuel Macron, sobre a carne bovina brasileira. A entidade classificou como incompatível",
+   "classe": {
+    "relevante": true,
+    "direcao": "neutro",
+    "variavel": "exportacao"
+   }
+  },
+  {
+   "fonte": "Canal do Criador",
+   "titulo": "Cotação da novilha e da vaca sobe em São Paulo; veja cenário do mercado",
+   "link": "https://canaldocriador.com.br/lance-rural/cotacao-da-novilha-vaca-sao-paulo/",
+   "data": "2026-11-25",
+   "resumo": "Preços das fêmeas avançaram R$ 1 por arroba no mercado paulista, enquanto a oferta restrita de bovinos impulsionou as cotações em Mato Grosso",
+   "classe": {
+    "relevante": true,
+    "direcao": "sobe",
+    "variavel": "mercado"
+   }
+  },
+  {
+   "fonte": "Canal do Criador",
+   "titulo": "Exportação de gado vivo tem outubro recorde e supera volume de 2025",
+   "link": "https://canaldocriador.com.br/canal-do-criador/exportacao-gado-vivo-recorde-outubro-2026/",
+   "data": "2026-11-24",
+   "resumo": "Brasil embarcou 151,8 mil bovinos em outubro e chegou a 1,2 milhão de cabeças exportadas em 2026, com crescimento de 41,3% no acumulado do ano",
+   "classe": {
+    "relevante": true,
+    "direcao": "sobe",
+    "variavel": "exportacao"
+   }
+  }
+ ]
+}
