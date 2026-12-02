@@ -1,7 +1,7 @@
 {
  "fonte": "Banco Central do Brasil, SGS série 4189",
  "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4189/dados?formato=json&dataInicial=01/01/1994",
- "coletadoEm": "2026-12-01T11:24:50.239Z",
+ "coletadoEm": "2026-12-02T17:57:46.296Z",
  "dados": [
   {
    "data": "1994-01-01",
@@ -1581,6 +1581,10 @@
   },
   {
    "data": "2026-11-01",
+   "valor": 13.65
+  },
+  {
+   "data": "2026-12-01",
    "valor": 13.65
   }
  ]

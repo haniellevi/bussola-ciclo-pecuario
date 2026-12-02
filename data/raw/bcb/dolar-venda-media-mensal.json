@@ -1,7 +1,7 @@
 {
  "fonte": "Banco Central do Brasil, SGS série 3698",
  "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.3698/dados?formato=json&dataInicial=01/01/1994",
- "coletadoEm": "2026-12-01T11:24:53.512Z",
+ "coletadoEm": "2026-12-02T17:57:52.055Z",
  "dados": [
   {
    "data": "1994-01-01",
@@ -1578,6 +1578,10 @@
   {
    "data": "2026-10-01",
    "valor": 5.1294
+  },
+  {
+   "data": "2026-11-01",
+   "valor": 5.6645
   }
  ]
 }
