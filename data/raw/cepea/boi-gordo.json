@@ -36528,6 +36528,11 @@
    "data": "2026-12-02",
    "valor": 397.2,
    "origem": "estimado-scot"
+  },
+  {
+   "data": "2026-12-03",
+   "valor": 397.2,
+   "origem": "estimado-scot"
   }
  ],
  "coletaAutomatica": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/boi-gordo-indicador-esalq-bmf",

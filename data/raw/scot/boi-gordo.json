@@ -1,7 +1,7 @@
 {
  "fonte": "Scot Consultoria, boi gordo mercado físico (preço bruto, R$/@)",
  "url": "https://www.scotconsultoria.com.br/cotacoes/boi-gordo/",
- "coletadoEm": "2026-12-03T21:55:24.411Z",
+ "coletadoEm": "2026-12-04T11:23:09.089Z",
  "dados": [
   {
    "data": "2026-10-14",
@@ -3438,6 +3438,107 @@
     "PA Paragominas": {
      "vista": 389,
      "prazo30": 393
+    },
+    "RO Sudeste": {
+     "vista": 381,
+     "prazo30": 385
+    },
+    "TO Sul": {
+     "vista": 388,
+     "prazo30": 392
+    },
+    "TO Norte": {
+     "vista": 386,
+     "prazo30": 390
+    }
+   }
+  },
+  {
+   "data": "2026-12-03",
+   "pracas": {
+    "SP Barretos": {
+     "vista": 391,
+     "prazo30": 395
+    },
+    "SP Araçatuba": {
+     "vista": 391,
+     "prazo30": 395
+    },
+    "MG Triângulo": {
+     "vista": 391,
+     "prazo30": 395
+    },
+    "MG B.Horizonte": {
+     "vista": 389,
+     "prazo30": 393
+    },
+    "MG Norte": {
+     "vista": 386,
+     "prazo30": 390
+    },
+    "MG Sul": {
+     "vista": 384,
+     "prazo30": 388
+    },
+    "GO Goiânia": {
+     "vista": 384,
+     "prazo30": 388
+    },
+    "GO Reg. Sul": {
+     "vista": 383,
+     "prazo30": 387
+    },
+    "MS Dourados": {
+     "vista": 386,
+     "prazo30": 390
+    },
+    "MS C. Grande": {
+     "vista": 386,
+     "prazo30": 390
+    },
+    "MS Três Lagoas": {
+     "vista": 386,
+     "prazo30": 390
+    },
+    "BA Sul": {
+     "vista": 388,
+     "prazo30": 392
+    },
+    "BA Oeste": {
+     "vista": 390,
+     "prazo30": 394
+    },
+    "MT Norte": {
+     "vista": 379,
+     "prazo30": 383
+    },
+    "MT Sudoeste": {
+     "vista": 376,
+     "prazo30": 380
+    },
+    "MT Sudeste": {
+     "vista": 376,
+     "prazo30": 380
+    },
+    "PR Noroeste": {
+     "vista": 397.5,
+     "prazo30": 402
+    },
+    "MA Oeste": {
+     "vista": 388,
+     "prazo30": 392
+    },
+    "PA Marabá": {
+     "vista": 389,
+     "prazo30": 393
+    },
+    "PA Redenção": {
+     "vista": 383,
+     "prazo30": 387
+    },
+    "PA Paragominas": {
+     "vista": 391,
+     "prazo30": 395
     },
     "RO Sudeste": {
      "vista": 381,
