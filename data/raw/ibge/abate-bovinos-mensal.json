@@ -1,7 +1,7 @@
 {
  "fonte": "IBGE, Pesquisa Trimestral do Abate de Animais, tabela 1092",
  "url": "https://apisidra.ibge.gov.br/values/t/1092/n1/all/v/284/p/all/c12716/allxt/c18/all",
- "coletadoEm": "2026-12-12T12:06:11.879Z",
+ "coletadoEm": "2026-12-15T16:21:10.055Z",
  "dados": [
   {
    "mes": "1997-01",
@@ -2969,51 +2969,75 @@
   },
   {
    "mes": "2026-01",
-   "total": 3442072,
-   "bois": 1672410,
-   "vacas": 1098126,
-   "novilhos": 153496,
-   "novilhas": 518040
+   "total": 3451472,
+   "bois": 1674578,
+   "vacas": 1110712,
+   "novilhos": 152295,
+   "novilhas": 513887
   },
   {
    "mes": "2026-02",
-   "total": 3243012,
-   "bois": 1430838,
-   "vacas": 1138249,
-   "novilhos": 132832,
-   "novilhas": 541093
+   "total": 3249864,
+   "bois": 1430904,
+   "vacas": 1151753,
+   "novilhos": 132193,
+   "novilhas": 535014
   },
   {
    "mes": "2026-03",
-   "total": 3626763,
-   "bois": 1623399,
-   "vacas": 1225422,
-   "novilhos": 143977,
-   "novilhas": 633965
+   "total": 3632441,
+   "bois": 1625667,
+   "vacas": 1237055,
+   "novilhos": 143095,
+   "novilhas": 626624
   },
   {
    "mes": "2026-04",
-   "total": 3473610,
-   "bois": 1565836,
-   "vacas": 1150238,
-   "novilhos": 142436,
-   "novilhas": 615100
+   "total": 3499279,
+   "bois": 1567882,
+   "vacas": 1175946,
+   "novilhos": 144105,
+   "novilhas": 611346
   },
   {
    "mes": "2026-05",
-   "total": 3588664,
-   "bois": 1694841,
-   "vacas": 1134594,
-   "novilhos": 147295,
-   "novilhas": 611934
+   "total": 3617536,
+   "bois": 1696915,
+   "vacas": 1161365,
+   "novilhos": 148882,
+   "novilhas": 610374
   },
   {
    "mes": "2026-06",
-   "total": 3659069,
-   "bois": 1754876,
-   "vacas": 1138672,
-   "novilhos": 157821,
-   "novilhas": 607700
+   "total": 3686734,
+   "bois": 1756108,
+   "vacas": 1166384,
+   "novilhos": 158511,
+   "novilhas": 605731
+  },
+  {
+   "mes": "2026-07",
+   "total": 3303397,
+   "bois": 1656190,
+   "vacas": 1027175,
+   "novilhos": 138729,
+   "novilhas": 481303
+  },
+  {
+   "mes": "2026-08",
+   "total": 3250911,
+   "bois": 1699194,
+   "vacas": 941781,
+   "novilhos": 149064,
+   "novilhas": 460872
+  },
+  {
+   "mes": "2026-09",
+   "total": 3267260,
+   "bois": 1749989,
+   "vacas": 925498,
+   "novilhos": 138241,
+   "novilhas": 453532
   }
  ]
 }
