@@ -1,7 +1,7 @@
 {
  "fonte": "Banco Central do Brasil, SGS série 190",
  "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.190/dados?formato=json&dataInicial=01/01/1994",
- "coletadoEm": "2026-12-17T02:56:37.978Z",
+ "coletadoEm": "2026-12-19T01:49:36.088Z",
  "dados": [
   {
    "data": "1994-01-01",
