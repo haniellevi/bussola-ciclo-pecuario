@@ -1,7 +1,7 @@
 {
  "fonte": "Scot Consultoria, boi gordo mercado físico (preço bruto, R$/@)",
  "url": "https://www.scotconsultoria.com.br/cotacoes/boi-gordo/",
- "coletadoEm": "2026-12-24T02:58:52.108Z",
+ "coletadoEm": "2026-12-25T02:51:58.208Z",
  "dados": [
   {
    "data": "2026-10-14",
@@ -4557,6 +4557,107 @@
     "TO Sul": {
      "vista": 380.5,
      "prazo30": 384
+    },
+    "TO Norte": {
+     "vista": 378.5,
+     "prazo30": 382
+    }
+   }
+  },
+  {
+   "data": "2026-12-23",
+   "pracas": {
+    "SP Barretos": {
+     "vista": 389,
+     "prazo30": 393
+    },
+    "SP Araçatuba": {
+     "vista": 389,
+     "prazo30": 393
+    },
+    "MG Triângulo": {
+     "vista": 386,
+     "prazo30": 390
+    },
+    "MG B.Horizonte": {
+     "vista": 384,
+     "prazo30": 388
+    },
+    "MG Norte": {
+     "vista": 390,
+     "prazo30": 394
+    },
+    "MG Sul": {
+     "vista": 384,
+     "prazo30": 388
+    },
+    "GO Goiânia": {
+     "vista": 379.5,
+     "prazo30": 383
+    },
+    "GO Reg. Sul": {
+     "vista": 378.5,
+     "prazo30": 382
+    },
+    "MS Dourados": {
+     "vista": 384,
+     "prazo30": 388
+    },
+    "MS C. Grande": {
+     "vista": 384,
+     "prazo30": 388
+    },
+    "MS Três Lagoas": {
+     "vista": 383,
+     "prazo30": 387
+    },
+    "BA Sul": {
+     "vista": 376.5,
+     "prazo30": 380
+    },
+    "BA Oeste": {
+     "vista": 381.5,
+     "prazo30": 385
+    },
+    "MT Norte": {
+     "vista": 371.5,
+     "prazo30": 375
+    },
+    "MT Sudoeste": {
+     "vista": 371.5,
+     "prazo30": 375
+    },
+    "MT Sudeste": {
+     "vista": 372.5,
+     "prazo30": 376
+    },
+    "PR Noroeste": {
+     "vista": 396,
+     "prazo30": 400
+    },
+    "MA Oeste": {
+     "vista": 386,
+     "prazo30": 390
+    },
+    "PA Marabá": {
+     "vista": 385,
+     "prazo30": 389
+    },
+    "PA Redenção": {
+     "vista": 380.5,
+     "prazo30": 384
+    },
+    "PA Paragominas": {
+     "vista": 388,
+     "prazo30": 392
+    },
+    "RO Sudeste": {
+     "vista": 371.5,
+     "prazo30": 375
+    },
+    "TO Sul": {
+     "vista": 379.5,
+     "prazo30": 383
     },
     "TO Norte": {
      "vista": 378.5,
